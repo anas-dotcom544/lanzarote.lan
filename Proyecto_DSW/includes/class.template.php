@@ -1,4 +1,3 @@
-
 <?php
 
 class Template
@@ -31,6 +30,32 @@ class Template
         }
 
         return $contenido;
+    }
+
+    static function seccion()
+    {
+        $contenido = '';
+
+        switch(Campo::val('seccion'))
+        {
+            case 'usuarios':
+                $contenido = UsuarioControlador::pintar();
+            break;
+
+            default:
+                $contenido = PortadaControlador::pintar();
+            break;
+        }
+
+        return $contenido;
+    }
+
+    static function volver($url_volver, $h1)
+    {
+        return "
+            <a href=\"{$url_volver}\" class=\"btn btn-secondary mb-5\">Volver <i class=\"bi bi-arrow-return-left\"></i></a>
+            <h1 class=\"text-center text-uppercase mb-4\">{$h1}</h1>
+        ";
     }
 
     static function header($titulo, $descripcion = '', $paginaInterior = false)

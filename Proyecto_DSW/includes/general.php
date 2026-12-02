@@ -30,22 +30,19 @@ spl_autoload_register(function ($class_name) {
             break;
 
         default:
-            $subdirectorio = 'modelo/';
+            $subdirectorio = strpos($class_name, 'Controlador') ? 'controlador/' : 'modelo/';
             break;
     }
 
     require_once __DIR__ . "/{$subdirectorio}class." . strtolower($class_name) . '.php';
 });
 
-
-// Lee una fecha de BBDD (formato AAAAMMDD), y la devuelve en formato DD/MM/AAA donde la / es personalizable
 function formato_DDMMAAAA($fecha_AAAAMMDD, $sep = '/')
 {
     $fecha_AAAAMMDD = str_replace('-', '', $fecha_AAAAMMDD);
 
     return substr($fecha_AAAAMMDD, 6) . $sep . substr($fecha_AAAAMMDD, 4, 2) . $sep . substr($fecha_AAAAMMDD, 0, 4);
 }
-
 
 function fecha_valida($fecha)
 {

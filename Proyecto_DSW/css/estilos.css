@@ -18,3 +18,22 @@
 header.masthead {
     background-image: url("../img/lanzarotefondo.jpg");
 }
+
+.idiomas {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-left: 12px;
+}
+
+.idiomas a {
+    display: inline-flex;
+    align-items: center;
+}
+
+.idiomas img {
+    display: block;
+    width: 24px;
+    height: 18px;
+    object-fit: contain;
+}
