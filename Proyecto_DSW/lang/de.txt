@@ -15,3 +15,13 @@ email:E-Mail
 alta_usuario:Benutzerregistrierung
 anterior:Zurück
 siguiente:Weiter
+placeholder_nombre:Geben Sie Ihren Vornamen ein
+placeholder_apellido1:Geben Sie Ihren ersten Nachnamen ein
+placeholder_apellido2:Geben Sie Ihren zweiten Nachnamen ein
+placeholder_email:Geben Sie Ihre E-Mail-Adresse ein
+placeholder_fecha_nacimiento:Geben Sie Ihr Geburtsdatum ein
+valor_obligatorio: Dieses Feld ist erforderlich
+confirmar_eliminacion:Löschen bestätigen
+mensaje_confirmar_eliminacion:Möchten Sie diesen Benutzer wirklich löschen?
+cancelar:Abbrechen
+eliminar:Löschen

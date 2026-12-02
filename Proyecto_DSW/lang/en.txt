@@ -15,3 +15,13 @@ email:E-mail
 alta_usuario:User Registration
 anterior:Previous
 siguiente:Next
+placeholder_nombre:Enter your first name
+placeholder_apellido1:Enter your first surname
+placeholder_apellido2:Enter your second surname
+placeholder_email:Enter your email
+placeholder_fecha_nacimiento:Enter your date of birth
+valor_obligatorio: This field is required
+confirmar_eliminacion:Confirm deletion
+mensaje_confirmar_eliminacion:Are you sure you want to delete this user?
+cancelar:Cancel
+eliminar:Delete

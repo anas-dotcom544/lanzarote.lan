@@ -2,25 +2,45 @@
 
 ob_start();
 
+ini_set('pcre.jit', '0');
+
 define('TOTAL_PAGINAS_LISTADO', 10);
 
 spl_autoload_register(function ($class_name) {
 
     $subdirectorio = 'modelo/';
 
-    if ($class_name == 'BBDD' || $class_name == 'Query')
-        $subdirectorio = 'bbdd/';
-    elseif ($class_name == 'Template' || $class_name == 'Idioma')
-        $subdirectorio = '';
+    switch ($class_name) {
+        case 'BBDD':
+        case 'Query':
+            $subdirectorio = 'bbdd/';
+            break;
+
+        case 'Template':
+        case 'Idioma':
+        case 'Campo':
+        case 'Elemento':
+        case 'Formulario':
+        case 'Hidden':
+        case 'Date':
+        case 'Email':
+        case 'Text':
+        case 'Select':
+            $subdirectorio = '';
+            break;
+
+        default:
+            $subdirectorio = 'modelo/';
+            break;
+    }
 
     require_once __DIR__ . "/{$subdirectorio}class." . strtolower($class_name) . '.php';
 });
 
 
-//Lee una fecha de BBDD (formato AAAAMMDD), y la devuelve en formato DD/MM/AAA donde la / es personalizable
+// Lee una fecha de BBDD (formato AAAAMMDD), y la devuelve en formato DD/MM/AAA donde la / es personalizable
 function formato_DDMMAAAA($fecha_AAAAMMDD, $sep = '/')
 {
-
     $fecha_AAAAMMDD = str_replace('-', '', $fecha_AAAAMMDD);
 
     return substr($fecha_AAAAMMDD, 6) . $sep . substr($fecha_AAAAMMDD, 4, 2) . $sep . substr($fecha_AAAAMMDD, 0, 4);

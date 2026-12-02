@@ -15,3 +15,13 @@ email:E-mail
 alta_usuario:Alta de usuario
 anterior:Anterior
 siguiente:Siguiente
+placeholder_nombre:Introduce tu nombre
+placeholder_apellido1:Introduce tu primer apellido
+placeholder_apellido2:Introduce tu segundo apellido
+placeholder_email:Introduce tu E-mail
+placeholder_fecha_nacimiento:Introduce tu fecha de nacimiento
+valor_obligatorio: El valor es obligatorio
+confirmar_eliminacion:Confirmar eliminación
+mensaje_confirmar_eliminacion:¿Estás seguro de que quieres eliminar este usuario?
+cancelar:Cancelar
+eliminar:Eliminar
