@@ -54,7 +54,7 @@ class Select extends Elemento
 
         return "
             {$this->previo_envoltorio}
-            <select {$disabled} name=\"{$this->nombre}\" class=\"form-control\" id=\id{$this->nombre}\">
+            <select {$disabled} name=\"{$this->nombre}\" class=\"form-control\" id=id{$this->nombre}\">
                 {$options}
             </select>
             {$this->literal_error}
